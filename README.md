@@ -25,7 +25,7 @@ https://bmjpublichealth.bmj.com/content/4/2/e004452
 https://data.gov.hk/en-data/dataset/hk-hhb-hhbvhis-vhis-standard-premium/resource/b6550769-8730-4f2c-9f52-c3041e4e7174
 
 # Data Manipulation
-Python is used to extract premiums information from the VHIS **Standard Premiums** JSON file, certification no, company name, plan name, age, female non-smoker premium.
+Python is used to extract premiums information from the VHIS Standard Premiums JSON file, certification no, company name, plan name, age, female non-smoker premium.
 
 Data is aggregated by plan name to show the running premium of a selected age range from the dashboard filter.
 
