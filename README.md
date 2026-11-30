@@ -10,23 +10,18 @@ In this project, a dashboard is created for showing top 10 cancer types in femal
 
 ### Sources:
 **Overview of Hong Kong Breast Cancer Statistics (Aug 2026)**
-
 https://www3.ha.org.hk/cancereg/pdf/factsheet/2024/breast_2024.pdf
 
 **The First Report of Stage-specific Survival of  Breast and Colorectal Cancers in Hong Kong (2019)**
-
 https://www3.ha.org.hk/cancereg/pdf/survival/Stage-specific%20Survival%20of%20BRC%20and%20CRC%20in%20HK.pdf
 
 **Cancer Statistics Query Systems - Incidence Rate & Mortality Rate for Breast Cancer**
-
 https://www3.ha.org.hk/cancereg/allages.asp
 
 **Real-world evidence of mammography screening from the Hong Kong Breast Cancer Registry: a cost minimisation analysis of 15 144 patients with breast cancer (May 2026)**
-
 https://bmjpublichealth.bmj.com/content/4/2/e004452
 
 **Standard Premiums of the Voluntary Health Insurance Scheme Certified Plans (Nov 2026)**
-
 https://data.gov.hk/en-data/dataset/hk-hhb-hhbvhis-vhis-standard-premium/resource/b6550769-8730-4f2c-9f52-c3041e4e7174
 
 # Data Manipulation
