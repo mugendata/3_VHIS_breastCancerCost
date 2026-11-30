@@ -5,7 +5,7 @@ In this project, a dashboard is created for showing top 10 cancer types in femal
 
 ### Assumptions and Caveats:
 1. Each VHIS plan has different reimbursement policies, full treatment costs may not fully covered by the selected plan. The dashboard shows high level comparison for reference only. More detailed information should be gathered and understood before joining any plan.
-2. Treatment costs shown are model-based estimates that drawn from Hao Z et al., BMJ Public Health 2026 (https://doi.org/10.1136/bmjph-2025-004452), and may vary from patient to patient. The estimates should be read as reference rather than definitive.
+2. Treatment costs shown are model-based estimates that drawn from Hao Z et al., BMJ Public Health 2026 and may vary from patient to patient. The estimates should be read as reference only.
 3. The survival statistics include relative survival by stage for breast cancer diagnosed during 2010-2017, with follow-up to 2019. This is the most updated report published by Hong Kong Cancer Registry, Hospital Authority.
 
 ### Sources:
