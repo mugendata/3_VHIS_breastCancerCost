@@ -34,4 +34,4 @@ Data is aggregated by plan name to show the running premium of a selected age ra
 # Insights
 To interact with the Cumulative VHIS Premiums vs. Estimated Treatment Cost Benchmarks chart please click here: https://public.tableau.com/app/profile/l.chan/viz/VHISPremiumVSBreatCancerTreatmentCostinHongKong/Dashboard1#1
 
-![alt text](https://github.com/mugendata/3_VHIS_breastCancerCost/blob/main/img/breastCancer_VHIS_dashboard.png)
+![alt text](https://github.com/mugendata/3_VHIS_breastCancerCost/blob/main/img/breastCancer_VHIS_dashboard_v2.png)
